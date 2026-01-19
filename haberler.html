@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Volky Haber - Güncel Haberler</title>
+    <link rel="stylesheet" href="css/haberler.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1 class="logo">Volky Haber</h1>
+        <div class="controls">
+          <input type="text" id="searchInput" placeholder="Haber ara..." />
+          <select id="countrySelect">
+            <option value="">Tüm Ülkeler</option>
+            <option value="tr">Türkiye</option>
+            <option value="us">ABD</option>
+            <option value="gb">İngiltere</option>
+          </select>
+          <button id="themeToggle" class="theme-toggle">
+            <i class="fas fa-sun sun-icon"></i>
+            <i class="fas fa-moon moon-icon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="categories">
+      <div class="container">
+        <button class="tab active" data-category="">Tümü</button>
+        <button class="tab" data-category="general">Genel</button>
+        <button class="tab" data-category="sports">Spor</button>
+        <button class="tab" data-category="technology">Teknoloji</button>
+        <button class="tab" data-category="business">Ekonomi</button>
+        <button class="tab" data-category="entertainment">Magazin</button>
+        <button class="tab" data-category="politics">Siyaset</button>
+        <button class="tab" data-category="health">Sağlık</button>
+        <button class="tab" data-category="science">Bilim</button>
+      </div>
+    </nav>
+
+    <main class="container">
+      <div id="newsGrid" class="news-grid"></div>
+      <p id="loading" class="loading" style="display: none">Yükleniyor...</p>
+      <p id="noResults" class="no-results" style="display: none">
+        Sonuç bulunamadı.
+      </p>
+      <p id="endMessage" class="loading" style="display: none">
+        Tüm haberler yüklendi.
+      </p>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© 2025 Volky Haber - Tüm Hakları Saklıdır</p>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/haberler.js"></script>
+  </body>
+</html>

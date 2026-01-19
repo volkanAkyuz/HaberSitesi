@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haber Detayı - VOLKY HABER</title>
+    <link rel="stylesheet" href="css/haberdetay.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <a href="haberler.html" class="back-btn">← Ana Sayfa</a>
+        <button id="themeToggle" class="theme-toggle">
+          <i class="fas fa-sun sun-icon"></i>
+          <i class="fas fa-moon moon-icon"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <article id="newsDetail">
+        <img id="detailImg" src="" alt="Haber Resmi" />
+        <h1 id="detailTitle">Yükleniyor...</h1>
+        <div class="meta" id="detailMeta"></div>
+        <div id="detailContent" class="content"></div>
+        <a id="originalLink" class="original-btn" target="_blank"
+          >Orijinal Haberi Oku →</a
+        >
+      </article>
+
+      <p id="loading" class="loading">Yükleniyor...</p>
+      <p id="errorMsg" class="error" style="display: none"></p>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© 2025 Volky Haber - Tüm Hakları Saklıdır</p>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/haberdetay.js"></script>
+  </body>
+</html>
